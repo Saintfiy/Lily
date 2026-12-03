@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lily Point-Lines</title>
+<title>Lily</title>
+<meta property="og:title" content="Lily">
 <style>
   html, body {
     margin: 0;
@@ -1589,7 +1590,7 @@
         if (!blob) return;
         const url = URL.createObjectURL(blob);
         const link = document.createElement('a');
-        link.download = 'lily-point-lines.png';
+        link.download = 'lily.png';
         link.href = url;
         document.body.appendChild(link);
         link.click();
@@ -1598,7 +1599,7 @@
       }, 'image/png');
     } else {
       const link = document.createElement('a');
-      link.download = 'lily-point-lines.png';
+      link.download = 'lily.png';
       link.href = cv.toDataURL('image/png');
       link.click();
     }
